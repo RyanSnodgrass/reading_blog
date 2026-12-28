@@ -1,6 +1,6 @@
 ---
 title: The Count Of Monte Cristo
-date: 2026-12-27 19:33 UTC
+date: 2026-12-28 19:33 UTC
 author: Alexandre Dumas
 wordcount:
 pages: 1_243
@@ -24,7 +24,7 @@ The first thing people notice about The Count of Monte Cristo is the sheer lengt
 
 The opening 200 pages are the most thrilling and engrossing literature I’ve read in a long time. Our protagonist Edmond Dantès is a likable, newly appointed ship captain on the eve of his marriage to the love of his life. Everything is going perfectly for a long and happy life. Except it’s all going to be unjustly taken from him and we the reader know that from the beginning which makes it terrifically tragic.
 
-Edmond has several conspirators who can’t stand him for their own selfish reasons. They conspire to frame him for a political crime at the table of his own wedding reception, no less. It’s even more regrettable when the book keeps teasing ways out that could have prevented these unfortunate events, but each one ultimately fails.
+Edmond has several conspirators who can’t stand him for their own selfish reasons. They conspire to frame him for a political crime at the table of his own wedding reception, no less. It’s even more regrettable when the book keeps teasing ways out that could have prevented these unfortunate events, but each ultimately fails.
 
 He’s arrested at “the height of happiness” and imprisoned on the island fortress Château d’If with no charges brought against him, no trial, and no outside contact. He is locked away and forgotten, which I hear is the worst thing a prisoner can feel.
 
