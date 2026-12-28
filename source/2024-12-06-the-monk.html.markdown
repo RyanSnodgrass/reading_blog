@@ -8,6 +8,7 @@ tags:
   - English
   - Fiction
   - Reading
+  - Classic
 author: Matthew Lewis
 estimated_time: 6.5 min
 wordcount: 137000

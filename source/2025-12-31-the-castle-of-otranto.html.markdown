@@ -14,6 +14,7 @@ tags:
   - Gothic
   - Fiction
   - Reading
+  - Classic
 ranking: C
 ---
 
