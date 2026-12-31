@@ -37,6 +37,13 @@
       <% current_article.tags.each do |tag| %>
         <%= link_to tag, tag_path(tag), class: "active-tag-pill" %>
       <% end %>
+      <script src="https://utteranc.es/client.js"
+              repo="RyanSnodgrass/reading_blog"
+              issue-term="pathname"
+              theme="github-light"
+              crossorigin="anonymous"
+              async>
+      </script>
     </div>
   </div>
   <div class="pt-7 pb-5 max-w-2xl px-6 py-6 mx-auto">
